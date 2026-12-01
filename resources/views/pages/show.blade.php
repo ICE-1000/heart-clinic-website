@@ -1,7 +1,7 @@
 @extends('layouts.site', ['title' => $page->is_home ? null : ($page->meta_title ?: $page->title), 'description' => $page->meta_description, 'bodyClass' => 'nh-page page-'.$page->slug])
 
 @push('styles')
-    <style>{!! $page->css !!}</style>
+    <style>{{ \App\Support\Blocks\BlockRenderer::css($page->css) }}</style>
 @endpush
 
 @section('content')

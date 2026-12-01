@@ -9,6 +9,94 @@
     --nh-pale: var(--g-color-5646bda, #C3E4FD);
     --nh-text: #4a5568;
     --nh-radius: 16px;
+
+    /* ==== SIZE CONTROLS – tune these numbers (1 = original design) ====
+       --nh-scale         overall size of everything on computer screens (0.85 = 85%)
+       --nh-space         share of the original spacing between sections/elements that is kept
+       --nh-type-desktop  extra shrink for headings, titles, numbers and button text on
+                          computer screens (text of 18px and larger; body text is left alone
+                          so it stays readable) */
+    --nh-scale: 0.85;
+    --nh-space: 0.45;
+    --nh-type-desktop: 0.72;
+    /* --nh-height-desktop  fixed minimum heights of banners, sections and cards
+       --nh-pad-desktop     padding inside boxes and cards (left/right) */
+    --nh-height-desktop: 0.75;
+    --nh-pad-desktop: 0.7;
+
+    /* used by the stylesheets; 1 on phones/tablets, the *-desktop values on computers */
+    --nh-type: 1;
+    --nh-height: 1;
+    --nh-pad: 1;
+}
+
+/* ---------- overall size: "zoom out" on computer screens (phones/tablets keep full size) */
+@media (min-width: 1025px) {
+    body.nh-site {
+        zoom: var(--nh-scale);
+        --nh-type: var(--nh-type-desktop);
+        --nh-height: var(--nh-height-desktop);
+        --nh-pad: var(--nh-pad-desktop);
+
+        /* heading sizes from the design (original value × --nh-type) */
+        --g-typography-ee3855c-font-size: calc(86.51px * var(--nh-type)); /* H1 */
+        --g-typography-bd7a6e8-font-size: calc(53.47px * var(--nh-type)); /* H2 */
+        --g-typography-8debd1b-font-size: calc(31px * var(--nh-type));    /* H3 */
+        /* card titles and buttons never go below 15px so they stay readable */
+        --g-typography-ddf1724-font-size: max(15px, calc(20.42px * var(--nh-type))); /* H4 / card titles */
+        --g-typography-02e74c4-font-size: max(15px, calc(20.42px * var(--nh-type))); /* large italic text */
+        --g-typography-accent-font-size: max(15px, calc(18px * var(--nh-type)));     /* buttons */
+    }
+
+    /* ---- HOME PAGE: more compact than the other pages (same meaning as the settings above) */
+    body.nh-site.page-home {
+        --nh-type-desktop: 0.6;
+        --nh-space: 0.35;
+        --nh-height-desktop: 0.6;
+        --nh-pad-desktop: 0.5;
+    }
+}
+
+/* Small card text (descriptions under card titles) was set with very tight line spacing
+   (1.0–1.1), which made the cards look crowded. */
+body.nh-site {
+    --g-typography-2b5de5b-line-height: 1.35em; /* small text (H6 style) */
+    --g-typography-f598c45-line-height: 1.3em;  /* H5 style */
+}
+
+/* ---------- tighter spacing: scale the imported layout's paddings and gaps by --nh-space */
+.nh-site .nh-e-con-full,
+.nh-site .nh-e-con > .nh-e-con-inner {
+    padding-block-start: calc(var(--padding-block-start, 0px) * var(--nh-space));
+    padding-block-end: calc(var(--padding-block-end, 0px) * var(--nh-space));
+}
+.nh-site .nh-element:where(.nh-e-con-full, .nh-widget),
+.nh-site .nh-e-con > .nh-e-con-inner {
+    gap: calc(var(--row-gap, 0px) * var(--nh-space)) calc(var(--column-gap, 0px) * var(--nh-space));
+}
+.nh-site .nh-widget:not(:last-child):not(.nh-absolute):not(.nh-widget__width-auto):not(.nh-widget__width-initial) {
+    margin-block-end: calc(var(--kit-widget-spacing, 20px) * var(--nh-space));
+}
+
+/* ---------- card & box sizes */
+/* fixed minimum heights (banners, cards) × --nh-height; boxes without one are unaffected */
+.nh-site .nh-e-con {
+    min-height: calc(var(--min-height) * var(--nh-height));
+}
+/* padding inside boxes and cards (left/right) × --nh-pad */
+.nh-site .nh-e-con {
+    padding-inline-start: calc(var(--padding-inline-start, 0px) * var(--nh-pad));
+    padding-inline-end: calc(var(--padding-inline-end, 0px) * var(--nh-pad));
+}
+/* testimonial cards in a row are all the same height */
+.nh-site .nhk-testimonial-slider .swiper-slide { height: auto; display: flex; }
+.nh-site .nhk-testimonial-slider .swiper-slide-inner,
+.nh-site .nhk-testimonial-slider .nhk-testimonial-inner,
+.nh-site .nhk-testimonial-slider .nhk-single-testimonial-slider { height: 100%; width: 100%; }
+/* tighter padding inside testimonial cards */
+@media (min-width: 1025px) {
+    .nh-site .nhk-testimonial-slider .nhk-single-testimonial-slider { padding: 24px 22px !important; }
+    .nh-site .nhk-testimonial-slider .nhk-commentor-content p { margin-bottom: 14px; }
 }
 
 /* ---------- icon pack used by the original widgets (only the glyphs in use) */

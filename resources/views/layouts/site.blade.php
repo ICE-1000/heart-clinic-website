@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="{{ asset('vendor/swiper/swiper.min.css') }}">
     <link rel="stylesheet" href="{{ asset('css/legacy.css') }}?v={{ @filemtime(public_path('css/legacy.css')) }}">
     <link rel="stylesheet" href="{{ asset('css/site.css') }}?v={{ @filemtime(public_path('css/site.css')) }}">
-    <style>{!! $header?->css !!}{!! $footer?->css !!}</style>
+    <style>{{ \App\Support\Blocks\BlockRenderer::css(($header?->css ?? '').($footer?->css ?? '')) }}</style>
     @stack('styles')
 </head>
 <body class="nh-site nh-default {{ $bodyClass ?? '' }}">

@@ -140,9 +140,23 @@ class BlockRenderer
         return url($url);
     }
 
-    /** All CSS needed for a list of blocks: the stored stylesheet plus nothing else (kept separate for clarity). */
+    /**
+     * Stored page/header/footer CSS, ready to print in a <style> tag.
+     * Large fixed font sizes are tied to the --nh-type setting (public/css/site.css),
+     * so one number controls how big headings look across the whole site.
+     */
     public static function css(?string $css): HtmlString
     {
-        return new HtmlString((string) $css);
+        return new HtmlString(static::scaleFontSizes((string) $css));
+    }
+
+    /** font-size:40px  ->  font-size:calc(40px * var(--nh-type, 1))   (only sizes of 18px and up) */
+    public static function scaleFontSizes(string $css): string
+    {
+        return preg_replace_callback(
+            '/font-size\s*:\s*(\d+(?:\.\d+)?)px/i',
+            fn ($m) => (float) $m[1] >= 18 ? 'font-size:calc('.$m[1].'px * var(--nh-type, 1))' : $m[0],
+            $css
+        );
     }
 }
