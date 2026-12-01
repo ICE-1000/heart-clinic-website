@@ -1,0 +1,1366 @@
+{
+    "manifest_version": "1.0.23",
+    "title": "Medizin - Medical Services Elementor Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.1",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/askit.dextheme.net",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Medizin Footer",
+            "screenshot": "screenshots\/medizin-footer.jpg",
+            "source": "templates\/medizin-footer.json",
+            "preview_url": "https:\/\/askit.dextheme.net\/medizin\/template-kit\/medizin-footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Medizin Header",
+            "screenshot": "screenshots\/medizin-header.jpg",
+            "source": "templates\/medizin-header.json",
+            "preview_url": "https:\/\/askit.dextheme.net\/medizin\/template-kit\/medizin-header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Medizin Contact MetForm",
+            "screenshot": "screenshots\/medizin-contact-metform.jpg",
+            "source": "templates\/medizin-contact-metform.json",
+            "preview_url": "https:\/\/askit.dextheme.net\/medizin\/template-kit\/medizin-contact-metform\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Medizin Appointment MetForm",
+            "screenshot": "screenshots\/medizin-appointment-metform.jpg",
+            "source": "templates\/medizin-appointment-metform.json",
+            "preview_url": "https:\/\/askit.dextheme.net\/medizin\/template-kit\/medizin-appointment-metform\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "404 Page",
+            "screenshot": "screenshots\/404-page.jpg",
+            "source": "templates\/404-page.json",
+            "preview_url": "https:\/\/askit.dextheme.net\/medizin\/template-kit\/404-page\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/askit.dextheme.net\/medizin\/template-kit\/contact\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Post",
+            "screenshot": "screenshots\/single-post.jpg",
+            "source": "templates\/single-post.json",
+            "preview_url": "https:\/\/askit.dextheme.net\/medizin\/template-kit\/single-post\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/askit.dextheme.net\/medizin\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-blog",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "FAQs",
+            "screenshot": "screenshots\/faqs.jpg",
+            "source": "templates\/faqs.json",
+            "preview_url": "https:\/\/askit.dextheme.net\/medizin\/template-kit\/faqs\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-faq",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Testimonials",
+            "screenshot": "screenshots\/testimonials.jpg",
+            "source": "templates\/testimonials.json",
+            "preview_url": "https:\/\/askit.dextheme.net\/medizin\/template-kit\/testimonials\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-testimonial",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Doctor Profile",
+            "screenshot": "screenshots\/doctor-profile.jpg",
+            "source": "templates\/doctor-profile.json",
+            "preview_url": "https:\/\/askit.dextheme.net\/medizin\/template-kit\/doctor-profile\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Our Doctors",
+            "screenshot": "screenshots\/our-doctors.jpg",
+            "source": "templates\/our-doctors.json",
+            "preview_url": "https:\/\/askit.dextheme.net\/medizin\/template-kit\/our-doctors\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-team",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Projects",
+            "screenshot": "screenshots\/projects.jpg",
+            "source": "templates\/projects.json",
+            "preview_url": "https:\/\/askit.dextheme.net\/medizin\/template-kit\/projects\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-portfolio",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Appointment",
+            "screenshot": "screenshots\/appointment.jpg",
+            "source": "templates\/appointment.json",
+            "preview_url": "https:\/\/askit.dextheme.net\/medizin\/template-kit\/appointment\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Service Detail",
+            "screenshot": "screenshots\/service-detail.jpg",
+            "source": "templates\/service-detail.json",
+            "preview_url": "https:\/\/askit.dextheme.net\/medizin\/template-kit\/service-detail\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/askit.dextheme.net\/medizin\/template-kit\/services\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-services",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About Us",
+            "screenshot": "screenshots\/about-us.jpg",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/askit.dextheme.net\/medizin\/template-kit\/about-us\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-about",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/askit.dextheme.net\/medizin\/template-kit\/home\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-hero",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "ElementsKit Lite",
+            "version": "3.7.5",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "MetForm",
+            "version": "4.0.6",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.33.1",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "logo-medizin-3.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/logo-medizin-3.png",
+            "templates": [
+                {
+                    "source": "templates\/medizin-footer.json",
+                    "name": "Medizin Footer"
+                }
+            ],
+            "filesize": 5856,
+            "dimensions": [
+                257,
+                83
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "logo-medizin-1.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/logo-medizin-1.png",
+            "templates": [
+                {
+                    "source": "templates\/medizin-header.json",
+                    "name": "Medizin Header"
+                }
+            ],
+            "filesize": 5887,
+            "dimensions": [
+                257,
+                83
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "LS7JZSV.jpg",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/LS7JZSV-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 159911,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "create-my-self.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/create-my-self.png",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/doctor-profile.json",
+                    "name": "Doctor Profile"
+                },
+                {
+                    "source": "templates\/appointment.json",
+                    "name": "Appointment"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 217567,
+            "dimensions": [
+                796,
+                677
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "XA8UPJJ.jpg",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/XA8UPJJ-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                },
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                },
+                {
+                    "source": "templates\/our-doctors.json",
+                    "name": "Our Doctors"
+                },
+                {
+                    "source": "templates\/projects.json",
+                    "name": "Projects"
+                },
+                {
+                    "source": "templates\/appointment.json",
+                    "name": "Appointment"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 96984,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "B9QXZXD.jpg",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/B9QXZXD-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 141229,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "ZZ9JXFR.jpg",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/ZZ9JXFR-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                }
+            ],
+            "filesize": 83677,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "ZLXP8MF.jpg",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/ZLXP8MF-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/projects.json",
+                    "name": "Projects"
+                }
+            ],
+            "filesize": 226620,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "man-generated-by-dall-e-1.jpg",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/man-generated-by-dall-e-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/doctor-profile.json",
+                    "name": "Doctor Profile"
+                },
+                {
+                    "source": "templates\/appointment.json",
+                    "name": "Appointment"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 20131,
+            "dimensions": [
+                600,
+                600
+            ],
+            "image_source": "self_created",
+            "image_urls": "image-generated-by-dall-e-ai"
+        },
+        {
+            "filename": "woman-generated-by-dall-e-1.jpg",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/woman-generated-by-dall-e-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/doctor-profile.json",
+                    "name": "Doctor Profile"
+                },
+                {
+                    "source": "templates\/appointment.json",
+                    "name": "Appointment"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 18996,
+            "dimensions": [
+                600,
+                600
+            ],
+            "image_source": "self_created",
+            "image_urls": "image-generated-by-dall-e-ai"
+        },
+        {
+            "filename": "man-generated-by-dall-e-2.jpg",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/man-generated-by-dall-e-2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/doctor-profile.json",
+                    "name": "Doctor Profile"
+                },
+                {
+                    "source": "templates\/appointment.json",
+                    "name": "Appointment"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 21296,
+            "dimensions": [
+                600,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "image-generated-by-dall-e-ai"
+        },
+        {
+            "filename": "woman-generated-by-dall-e-2.jpg",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/woman-generated-by-dall-e-2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/appointment.json",
+                    "name": "Appointment"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 36039,
+            "dimensions": [
+                600,
+                600
+            ],
+            "image_source": "self_created",
+            "image_urls": "image-generated-by-dall-e-ai"
+        },
+        {
+            "filename": "YXQM3CNa.jpg",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/YXQM3CNa-800x450.jpg",
+            "templates": [
+                {
+                    "source": "templates\/doctor-profile.json",
+                    "name": "Doctor Profile"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 176433,
+            "dimensions": [
+                1920,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "6YG3S9Ea.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/6YG3S9Ea.png",
+            "templates": [
+                {
+                    "source": "templates\/doctor-profile.json",
+                    "name": "Doctor Profile"
+                },
+                {
+                    "source": "templates\/our-doctors.json",
+                    "name": "Our Doctors"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 155197,
+            "dimensions": [
+                550,
+                700
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "7CH5V26.jpg",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/7CH5V26-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/doctor-profile.json",
+                    "name": "Doctor Profile"
+                },
+                {
+                    "source": "templates\/appointment.json",
+                    "name": "Appointment"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 178166,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "2W423DT.jpg",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/2W423DT-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-doctors.json",
+                    "name": "Our Doctors"
+                }
+            ],
+            "filesize": 201424,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "89YB3R8.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/89YB3R8.png",
+            "templates": [
+                {
+                    "source": "templates\/our-doctors.json",
+                    "name": "Our Doctors"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 146203,
+            "dimensions": [
+                550,
+                700
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "LXXYAW2.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/LXXYAW2.png",
+            "templates": [
+                {
+                    "source": "templates\/our-doctors.json",
+                    "name": "Our Doctors"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 155733,
+            "dimensions": [
+                550,
+                700
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "EBK33D9.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/EBK33D9.png",
+            "templates": [
+                {
+                    "source": "templates\/our-doctors.json",
+                    "name": "Our Doctors"
+                }
+            ],
+            "filesize": 136222,
+            "dimensions": [
+                550,
+                700
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "TUKKSEY.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/TUKKSEY.png",
+            "templates": [
+                {
+                    "source": "templates\/our-doctors.json",
+                    "name": "Our Doctors"
+                }
+            ],
+            "filesize": 168639,
+            "dimensions": [
+                550,
+                700
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "XZYE4WS.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/XZYE4WS.png",
+            "templates": [
+                {
+                    "source": "templates\/our-doctors.json",
+                    "name": "Our Doctors"
+                }
+            ],
+            "filesize": 137695,
+            "dimensions": [
+                550,
+                700
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "M4TET8S.jpg",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/M4TET8S-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-doctors.json",
+                    "name": "Our Doctors"
+                },
+                {
+                    "source": "templates\/projects.json",
+                    "name": "Projects"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 170824,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "R7GLGA2.jpg",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/R7GLGA2-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-doctors.json",
+                    "name": "Our Doctors"
+                },
+                {
+                    "source": "templates\/projects.json",
+                    "name": "Projects"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 185256,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "5K9F5NQ.jpg",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/5K9F5NQ-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-doctors.json",
+                    "name": "Our Doctors"
+                },
+                {
+                    "source": "templates\/projects.json",
+                    "name": "Projects"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 168182,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "UBDF69B.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/UBDF69B.png",
+            "templates": [
+                {
+                    "source": "templates\/our-doctors.json",
+                    "name": "Our Doctors"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 109273,
+            "dimensions": [
+                430,
+                696
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "create-my-self-5.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/create-my-self-5.png",
+            "templates": [
+                {
+                    "source": "templates\/our-doctors.json",
+                    "name": "Our Doctors"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 30749,
+            "dimensions": [
+                600,
+                600
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "SRWRDZP.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/SRWRDZP.png",
+            "templates": [
+                {
+                    "source": "templates\/our-doctors.json",
+                    "name": "Our Doctors"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 109717,
+            "dimensions": [
+                600,
+                696
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "XV8JNUW.jpg",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/XV8JNUW-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/projects.json",
+                    "name": "Projects"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 225531,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "LAGQ92Q.jpg",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/LAGQ92Q-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/appointment.json",
+                    "name": "Appointment"
+                }
+            ],
+            "filesize": 216773,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "TE9NB49.jpg",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/TE9NB49-800x450.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 205784,
+            "dimensions": [
+                1920,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "66N35QSa.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/66N35QSa.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 8543,
+            "dimensions": [
+                300,
+                300
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "66N35QSb.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/66N35QSb.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 9585,
+            "dimensions": [
+                300,
+                300
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "66N35QSc.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/66N35QSc.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 7987,
+            "dimensions": [
+                300,
+                300
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "66N35QSd.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/66N35QSd.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 11081,
+            "dimensions": [
+                300,
+                300
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "66N35QSe.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/66N35QSe.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 6902,
+            "dimensions": [
+                300,
+                300
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "66N35QSf.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/66N35QSf.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 11068,
+            "dimensions": [
+                300,
+                300
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "66N35QSh.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/66N35QSh.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 8919,
+            "dimensions": [
+                300,
+                300
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "66N35QSi.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/66N35QSi.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 12029,
+            "dimensions": [
+                300,
+                300
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "66N35QSg.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/66N35QSg.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 5434,
+            "dimensions": [
+                300,
+                300
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "RREDNMZ.jpg",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/RREDNMZ-800x450.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 153208,
+            "dimensions": [
+                1920,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "H7H7GWU.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/H7H7GWU.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 14104,
+            "dimensions": [
+                300,
+                100
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "T3KLPW.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/T3KLPW.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 8389,
+            "dimensions": [
+                300,
+                100
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "VSMTTEH.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/VSMTTEH.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 6344,
+            "dimensions": [
+                300,
+                100
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "74GGNHY.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/74GGNHY.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 14121,
+            "dimensions": [
+                300,
+                100
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "CD6MEW.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/CD6MEW.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 7684,
+            "dimensions": [
+                300,
+                100
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "BBMYEJ6.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/BBMYEJ6.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 8252,
+            "dimensions": [
+                300,
+                100
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        },
+        {
+            "filename": "SRNAL73.png",
+            "thumbnail_url": "https:\/\/askit.dextheme.net\/medizin\/wp-content\/uploads\/sites\/46\/2025\/11\/SRNAL73.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 15274,
+            "dimensions": [
+                300,
+                100
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/SCAE7UD6VL"
+        }
+    ]
+}
